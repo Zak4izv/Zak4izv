@@ -48,3 +48,16 @@
 ---
 
 ### 🕯️ My Path (Dev Journey)
+
+---
+
+### ⚔️ Motto
+> “In the dark of bugs and errors, I keep my fire lit.  
+>  Every crash, every failure — another chance to rise.”
+
+---
+
+<p align="center">
+  <img src="https://media.tenor.com/x5zUXY84MlwAAAAd/bonfire-dark-souls.gif" width="200">
+</p>
+
